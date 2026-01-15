@@ -1,0 +1,61 @@
+.weather-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.search-input {
+  border-radius: 12px 0 0 12px;
+}
+
+.temperature {
+  font-size: 64px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.city {
+  font-size: 20px;
+  color: #f1f1f1;
+  font-weight: 500;
+}
+
+.description {
+  color: #e0e0e0;
+}
+
+.weather-icon i {
+  font-size: 64px;
+  color: #ffd43b;
+}
+
+.info-title {
+  font-size: 14px;
+  color: #ddd;
+  margin-top: 5px;
+}
+
+.info-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .temperature {
+    font-size: 52px;
+  }
+
+  .weather-card {
+    padding: 20px;
+  }
+}
